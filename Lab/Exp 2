@@ -1,0 +1,7 @@
+from sklearn.metrics import confusion_matrix, accuracy_score
+actual = [0,1,0,1,1,0,1,0]
+predicted = [0,1,1,1,0,0,1,0]
+cm = confusion_matrix(actual, predicted)
+print("Confusion Matrix:")
+print(cm)
+print("Accuracy:", accuracy_score(actual, predicted))
